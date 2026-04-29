@@ -1,0 +1,51 @@
+:root {
+  --brand-khaki: #6A5F31;
+  --brand-khaki-hover: #544b27;
+  --brand-khaki-light: #f1efe6;
+  --bg-soft: #faf9f6;
+  --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+  background-color: var(--bg-soft);
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+}
+
+/* Bubbly Cards */
+.card {
+  border-radius: 30px;
+  border: none;
+  box-shadow: 0 20px 40px rgba(106, 95, 49, 0.08);
+  transition: var(--transition-smooth);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 30px 60px rgba(106, 95, 49, 0.12);
+}
+
+/* Smooth Form Inputs */
+input.form-control {
+  border-radius: 15px;
+  border: 2px solid #eee;
+  padding: 15px;
+  transition: var(--transition-smooth);
+}
+
+input.form-control:focus {
+  border-color: var(--brand-khaki);
+  box-shadow: 0 0 0 0.25rem rgba(106, 95, 49, 0.15);
+  transform: scale(1.02);
+}
+
+/* Animations */
+@keyframes bubble {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.bubbly-hover:hover {
+  animation: bubble 0.4s ease-in-out;
+}

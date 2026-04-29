@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cp-pa-viscosity-converter.vercel.app/sitemap.xml
